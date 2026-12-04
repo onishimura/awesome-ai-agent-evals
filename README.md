@@ -42,6 +42,7 @@ Before you trust any of these numbers, read [Adding Error Bars to Evals](https:/
 
 ### Coding
 
+- [MergeReady-Bench](https://arxiv.org/abs/2612.02506) - 50 tasks from recent PRs in 20 open-source repos; grades coding agents on solved, merge-ready (passes repo checks and code review judge) and trustworthy (verified, safe, accurate reporting), beyond test passing.
 - [Accelerate Bench](https://github.com/AdAstraAbyssoque/accelerate-bench) - 32 Harbor-format CPU optimization tasks on whole scientific applications, including GROMACS, OpenFOAM, and Quantum ESPRESSO. A separate private verifier scores correctness-gated runtime savings (Score@1). ([paper](https://arxiv.org/abs/2611.20882))
 - [Android Bench 2.0](https://developer.android.com/bench/methodology/2) - Google's benchmark for models and coding agents on Android development. Version 2.0 (Sep 2026) adds 30 multi-day tasks (app creation, library migrations, platform features, cross-platform conversions) on a private dataset, scored by pass rate and a continuous completion rate, with an LLM visual judge for UI; scores aren't comparable with the 1.0 task set.
 - [CRBugBench](https://arxiv.org/abs/2610.13668) - Code-review tasks where an agent inspects the pull request that introduced a human-verified bug and is scored on whether the review catches that bug. The paper reports 1,000 tasks across 98 GitHub repositories, plus 800 from proprietary industry repositories; the public release has 995 Harbor-format tasks from those 98 repositories. ([code](https://github.com/malusamayo/CRBugBench))
@@ -72,6 +73,7 @@ Before you trust any of these numbers, read [Adding Error Bars to Evals](https:/
 
 ### Tool use & function calling
 
+- [EnterpriseSim](https://arxiv.org/abs/2612.01881) - Open-source PostgreSQL-based gym of 83 enterprise tasks across six departments with injected timeouts and concurrent background bots; grades SQL state directly, no LLM judge, deterministic replay. ([code](https://github.com/EnterpriseSim/enterprisesim))
 - [AppWorld](https://arxiv.org/abs/2407.18901) - 9 simulated apps with 457 APIs, with state-based unit tests that check collateral damage; measures interactive coding agents on day-to-day tasks.
 - [Berkeley Function Calling Leaderboard (BFCL) V4](https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard) - Function-calling accuracy across single, parallel and multi-turn calls, plus V4's agentic web-search and memory tasks; checked by AST and execution.
 - [MCP-Universe](https://arxiv.org/abs/2508.14704) - Tasks against real Model Context Protocol servers (maps, GitHub, finance, browser and more) with execution-based evaluators; measures agents working through live MCP tools.
@@ -90,6 +92,10 @@ Before you trust any of these numbers, read [Adding Error Bars to Evals](https:/
 
 ### Multi-agent & long-horizon
 
+- [Cooperation Bench](https://labs.scale.com/blog/cooperation-bench) - 75 dynamic workplace tasks in a simulated company testing how well agents coordinate with multiple people.
+- [DC-Bench](https://arxiv.org/abs/2612.01503) - 800 trajectory pairs testing whether agent memory keeps the earlier information that changes the correct next action.
+- [HandsOffBench](https://arxiv.org/abs/2612.01122) - 32 everyday projects in a simulated world with 70 web apps and 194 stateful services; tests whether agents complete whole projects end-to-end without human intervention.
+- [RSI Bench](https://labs.scale.com/blog/rsi-bench) - Measures whether agents can improve 45 working LLM research baselines under fixed compute budgets.
 - [AgenticFinBench](https://arxiv.org/abs/2611.04813) - 230 real-world financial agent tasks (8 categories, 2 languages, 4 complexity levels) graded with question-specific rubrics plus a two-stage claim audit for hallucinations; harness choice moves grounding more than model choice in their study. ([code](https://github.com/NashnovaResearch/AgenticFinBench))
 - [Agents' Last Exam](https://github.com/rdi-berkeley/agents-last-exam) - Living benchmark of 1,000+ expert-sourced professional workflows across 55 subfields in 13 industry clusters, mostly mixing GUI and CLI work, graded against expert deliverables and milestone checks. Its hardest tier is far from saturated; public v1.1 selects 122 active tasks after 30 retirements. ([paper](https://arxiv.org/abs/2606.05405))
 - [ATLAS-Finance](https://github.com/Handshake-AI-Research/ATLAS-Finance) - 100 end-to-end investment-banking tasks across 13 simulated firms, packaged as Harbor environments. Agents must recover requirements from email, chat, calendar, notes, and files, reconcile conflicting updates, and build financial models graded by expert rubrics (median 124.5 criteria). ([paper](https://arxiv.org/abs/2611.22085), [data](https://huggingface.co/datasets/handshake-ai-research/ATLAS-Finance))
