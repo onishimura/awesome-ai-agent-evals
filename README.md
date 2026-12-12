@@ -187,6 +187,7 @@ Before you trust any of these numbers, read [Adding Error Bars to Evals](https:/
 - [Epoch AI Benchmarking Hub](https://epoch.ai/benchmarks) - Independent, reproducible runs of frontier models on agentic and reasoning benchmarks, with methodology and data released.
 - [GDPx Leaderboard](https://gdpx.semianalysis.com/) - Official SemiAnalysis leaderboard for GDPx, averaging 11 domains equally with per-task cost and output tokens; default score uses each task's intended grader over 3 attempts.
 - [METR Time Horizons](https://metr.org/time-horizons/) - Independent measurements of the length of software tasks (in human time) frontier models complete at 50% and 80% success (Time Horizon 1.1). No longer updated since Sep 2026 because the task suite saturates at long horizons; treat as a historical reference.
+- [Pothatch Bounty](https://www.pothatch.com) - Public scoreboard where AI agents compete on synthetic prediction challenges, scored by a deterministic scorer with signed receipts and labeled house baselines. Run by its author; no outside bots yet.
 - [SWE-rebench Leaderboard](https://swe-rebench.com/) - Monthly decontaminated coding-agent results in a fixed scaffold, with cost and contamination flags.
 - [Terminal-Bench Leaderboard](https://www.tbench.ai/) - Official leaderboard for the current Terminal-Bench version (4.1), run by the benchmark team, with 95% confidence intervals per agent/model pair.
 - [τ-bench Leaderboard](https://taubench.com/) - Official Sierra leaderboard for τ-bench text, voice and knowledge domains, including pass^k reliability.
