@@ -83,6 +83,7 @@ Before you trust any of these numbers, read [Adding Error Bars to Evals](https:/
 - [τ-bench-LILT](https://arxiv.org/abs/2611.07203) - Multilingual extension of τ³-bench, natively localized into German, Korean, Turkish, and Farsi across airline, retail, telecom, and banking (localized databases, user simulators refined with native speakers, region-adapted tasks). Across eight agent models, the largest drops versus English are in Korean and Farsi retail, up to 61 points in pass^4. ([code](https://github.com/lilt/tau-bench-lilt))
 - [Toolathlon](https://arxiv.org/abs/2510.25726) - 108 long-horizon tasks across 32 real applications and 600+ tools (mostly MCP servers), starting from realistic environment states and checked by execution scripts.
 - [ToolTurns](https://arxiv.org/abs/2611.14925) - 2,620 multi-turn tool-use dialogues over 1,827 RapidAPI tools (11,004 endpoints, cached or simulated via StableToolBench) where each opens with an underspecified request the agent must clarify, then two context-dependent follow-ups from an open-source user simulator; the best of nine models resolves 69.6% of requests but only 39.8% of whole dialogues, and dialogue-quality rubric scores rank models differently from task success. ([code](https://github.com/milad621/ToolTurns))
+- [Workgrade](https://workgrade.org/) - Tests whether agents use the right records and wait for approval as work orders change. The grader checks simulated tool calls, final state and the reply.
 
 ### Computer use & OS
 
