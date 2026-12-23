@@ -134,6 +134,7 @@ Before you trust any of these numbers, read [Adding Error Bars to Evals](https:/
 
 ## Eval frameworks & harnesses
 
+- [Agent VCR](https://github.com/ajayvnkt/agent-vcr) - Checks multi-step tool traces against expected call sequences and argument constraints, allowing unrelated steps between required calls.
 - [Ageval](https://github.com/ZJU-REAL/ageval) - Composable, durable evaluation framework for long-running agents (ZJU-REAL, NUS, Apple) that decouples task logic, harnesses, execution environments, and model configs via programmable task scripts and plugin slots, pairing activity logs with file snapshots for interruption recovery, same-progress branching, and terminal-action replay. MIT licensed. ([paper](https://arxiv.org/abs/2612.28044))
 - [BrowserGym](https://github.com/ServiceNow/BrowserGym) - A unified Gym environment for web agents that wraps WebArena, VisualWebArena, WorkArena, MiniWoB and more; pair it with AgentLab to run experiments.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Pytest-style open-source framework with agent metrics (task completion, tool correctness, plan adherence) and component-level tracing.
