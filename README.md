@@ -134,6 +134,7 @@ Before you trust any of these numbers, read [Adding Error Bars to Evals](https:/
 
 ## Eval frameworks & harnesses
 
+- [AgentClash](https://github.com/agentclash/agentclash) - Open-source (MIT) platform that runs the same task across models and agent harnesses in sandboxes, scores runs with deterministic validators and rubric-based LLM judges, and gates CI on regressions against a baseline run.
 - [Ageval](https://github.com/ZJU-REAL/ageval) - Composable, durable evaluation framework for long-running agents (ZJU-REAL, NUS, Apple) that decouples task logic, harnesses, execution environments, and model configs via programmable task scripts and plugin slots, pairing activity logs with file snapshots for interruption recovery, same-progress branching, and terminal-action replay. MIT licensed. ([paper](https://arxiv.org/abs/2612.28044))
 - [BrowserGym](https://github.com/ServiceNow/BrowserGym) - A unified Gym environment for web agents that wraps WebArena, VisualWebArena, WorkArena, MiniWoB and more; pair it with AgentLab to run experiments.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Pytest-style open-source framework with agent metrics (task completion, tool correctness, plan adherence) and component-level tracing.
